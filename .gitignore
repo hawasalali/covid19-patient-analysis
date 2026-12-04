@@ -1,0 +1,11 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Große Datendateien (bei Bedarf entfernen, falls die CSV mit ins Repo soll)
+*.csv
